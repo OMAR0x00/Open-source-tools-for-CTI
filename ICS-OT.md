@@ -7,6 +7,7 @@
 - SecurityWeek ICS News Column - https://www.securityweek.com/icsot
 - TheRecord by Recorded Future ICS articles - https://therecord.media/?s=Industrial+Control+Systems
 - IndustrialCyber - https://industrialcyber.co/news/
+- Industrial Cyber Brief (daily OT/ICS briefing) - https://brief.girder.in/
 
 #### `ICS vendor blogs`
 - Dragos - https://www.dragos.com/resources/
